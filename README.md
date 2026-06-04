@@ -85,7 +85,7 @@
 | 🚀 `subscribeOn(scheduler)` | Переносит саму подписку и выполнение источника на указанный Scheduler                |
 | 👀 `observeOn(scheduler)`   | Переносит обработку событий `onNext`, `onError`, `onComplete` на указанный Scheduler |
 
-Пример:
+### 💡 Пример использования
 
 ```java
 Observable.just(1,2,3,4,5)
